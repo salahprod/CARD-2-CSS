@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Вариант №10: Технология CSS</title>
+
+    <!-- 
+        1: ВНЕШНИЙ ФАЙЛ
+        Подключаем style1.css (все стили будут в нём)
+    -->
+    <link rel="stylesheet" href="style1.css">
+
+    <!-- 
+        4: ИМПОРТИРОВАННАЯ ТАБЛИЦА СТИЛЕЙ
+    -->
+    <style>
+        /* Комментарий CSS №1: Импорт дополнительных стилей */
+        @import url('additional.css');
+    </style>
+
+    <!-- 
+        3: ГЛОБАЛЬНАЯ ТАБЛИЦА СТИЛЕЙ (тег <style>)
+        Здесь оставляем только псевдоклассы и ограничение шрифта
+    -->
+    <style>
+        /* Комментарий CSS №2: Глобальные стили в head */
+        
+        /* ЗАДАНИЕ 4: Псевдоклассы для ссылок */
+        a:link {
+            color: green;
+            text-decoration: underline;
+        }
+        a:visited {
+            color: red;              
+            text-decoration: underline;
+        }
+        a:hover {
+            color: green;             
+            text-decoration: none;    
+            font-weight: bold;
+        }
+        a:active {
+            color: orange;
+        }
+
+        /* Ограничиваем размер шрифта для контента */
+        p, h3, div, blockquote {
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <!--
+        ЗАДАНИЕ 2: ВНУТРИТЕГОВЫЙ СТИЛЬ (Дата рождения)
+    -->
+    <p style="font-style: italic; color: red; text-align: right;">
+        <!-- Комментарий CSS №3: Внутритеговое включение -->
+        <strong>Дата рождения:</strong> 1 февраля 2008 года
+    </p>
+
+    <!-- ФИО -->
+    <h3>Чещевик Артём</h3>
+
+    <!--
+        ЗАДАНИЕ 3: Блок с увлечениями (стили из внешнего файла #hobby-block)
+    -->
+    <div id="hobby-block">
+        <p><strong>Мои увлечения:</strong> просмотр футбола и других различных видов спорта</p>
+    </div>
+
+    <!-- Ссылка на другую страницу -->
+    <p>
+        <a href="https://www.google.com" target="_blank">Перейти на другую страницу</a>
+    </p>
+
+    <!-- Ответ на вопрос о каскадности -->
+    <div style="background-color: #f0f0f0; padding: 10px; border: 1px solid #ccc; margin-top: 20px; font-size: 16px;">
+        <h4>Ответ на задание 5 (каскадность):</h4>
+        <p>Каскадность проявляется в приоритете стилей:</p>
+        <ul>
+            <li>Внешний файл (style1.css) задает body {font-size: 25mm;}</li>
+            <li>Глобальный стиль в head задает псевдоклассы для ссылок</li>
+            <li>Внутритеговый стиль для даты побеждает все (самый высокий приоритет)</li>
+        </ul>
+        <p>Побеждает наиболее специфичный селектор.</p>
+    </div>
+
+</body>
+</html>

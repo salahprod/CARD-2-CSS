@@ -1,0 +1,32 @@
+/*Внешняя таблица стилей */
+
+/* ЗАДАНИЕ 1: Стиль тела документа */
+body {
+    background-image: url('image/mark.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    font-size: 25mm;  /* Основное задание — размер шрифта 25 мм */
+    color: blue;
+    margin: 20px;
+}
+
+/* ЗАДАНИЕ 3: Стиль оформления блока текста (селектор-идентификатор) */
+#hobby-block {
+    background-color: red; 
+    width: 10cm;  
+    height: 5cm;
+    text-align: center;        
+    color: white;              
+    padding: 10px;
+    overflow: auto;
+    box-sizing: border-box;
+    font-size: 14px;           
+}
+
+/* Дополнительные стили для наглядности */
+h3 {
+    color: darkblue;
+    border-bottom: 2px solid lightgray;
+    padding-bottom: 5px;
+}
